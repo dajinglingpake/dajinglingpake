@@ -58,7 +58,6 @@
 <ul>
 <li><strong><a href="https://github.com/openai/codex">openai/codex</a></strong></li>
 <li><strong><a href="https://github.com/decolua/9router">decolua/9router</a></strong></li>
-<li><strong><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a></strong></li>
 <li><strong><a href="https://github.com/burrowers/garble">burrowers/garble</a></strong></li>
 </ul>
 <!-- CONTRIBUTED-REPOS:END -->
